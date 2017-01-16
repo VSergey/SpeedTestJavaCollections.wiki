@@ -1,7 +1,7 @@
 # Test results:
 
 ## 1. Primitives
-1. map<int,int>
+1. map [int,int]
 
 * Test put int elements
 
