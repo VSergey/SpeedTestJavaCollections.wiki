@@ -1,6 +1,6 @@
 1. Test maps
 * test put(int,int)
-![Test put](blob/master/docs/Test map.put.int.int.png)
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.put.int.int.png)
 
 * test get(int)
-![Test get](blob/master/docs/Test map.get.int.png)
+![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.get.int.png)
