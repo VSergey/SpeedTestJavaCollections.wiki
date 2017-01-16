@@ -1,4 +1,4 @@
-1. Test maps
+# 1. Test maps
 
 * test put(int,int)
 
@@ -16,4 +16,17 @@
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.put.int.int.png)
 
 * test get(int)
+
+| Map type                      | 50k   | 100k  |  500k   |  1000k  |
+| ----------------------------- |------:| -----:|--------:|--------:|
+| Hppc_IntIntHashMap            | 160.1 | 318.3 | 3,014.3 | 9,101.1 |
+| Oracle_LinkedMap              | 152.7 | 354.9 | 3,975.8 | 8,134.7 |
+| Oracle_HashMap                | 150.0 | 325.1 | 3,797.5 | 7,968.3 |
+| Hppc_IntIntScatterMap         | 117.2 | 245.7 | 2,123.0 | 6,424.3 |
+| FastUtil_IntLinkedOpenHashMap | 98.1  | 217.3 | 2,045.3 | 6,398.4 |
+| FastUtil_IntOpenHashMap       | 100.2 | 215.9 | 1,974.1 | 6,358.2 |
+| Koloboke_HashIntIntMap        | 77.2  | 168.2 | 1,268.0 | 4,374.3 |
+| Trove_TIntIntHashMap          | 66.5  | 135.9 | 667.9   | 1,341.3 |
+| Eclipse_IntIntHashMap         | 41.2  | 80.7  | 411.7   | 872.3   |
+
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.get.int.png)
