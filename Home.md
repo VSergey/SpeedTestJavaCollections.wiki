@@ -1,3 +1,3 @@
 # Test results:
 
-[Primitives](Primitives)
+1. [Primitives](Primitives)
