@@ -6,4 +6,4 @@
 
 * [int sets](Int sets)
 
-* [long sets](Int sets)
+* [long sets](long sets)
