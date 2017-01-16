@@ -30,3 +30,18 @@
 | Eclipse_IntIntHashMap         | 41.2  | 80.7  | 411.7   | 872.3   |
 
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.get.int.png)
+
+* test remove(int)
+
+| Map type                      | 50k   |   100k  |  500k   |  1000k  |
+| ----------------------------- |------:| -------:|--------:|--------:|
+| Eclipse_IntIntHashMap         | 543.8 | 1,278.1 | 10,048.8| 32,001.9|
+| Koloboke_HashIntIntMap        | 148.3 | 322.2   | 2,132.0 | 7,702.8 |
+| Hppc_IntIntHashMap            | 162.3 | 376.2   | 2,260.6 | 5,589.4 |
+| FastUtil_IntLinkedOpenHashMap | 173.1 | 324.7   | 1,640.3 | 4,573.6 |
+| FastUtil_IntOpenHashMap       | 115.5 | 249.9   | 1,573.2 | 4,013.9 |
+| Hppc_IntIntScatterMap         | 95.3  | 228.8   | 1,413.0 | 3,822.9 |
+| Trove_TIntIntHashMap          | 130.3 | 267.0   | 1,340.7 | 2,767.7 |
+| Oracle_LinkedMap              | 66.4  | 133.4   | 844.4   | 2,057.7 |
+
+![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.remove.int.png)
