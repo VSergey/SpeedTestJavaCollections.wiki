@@ -1,6 +1,6 @@
 ## Test (int) sets
 
-* test put(int,int)
+* test add(int)
 
 | Set type                      |   50k   |   100k   |   500k    |   1000k   |
 | ----------------------------- |--------:| --------:|----------:|----------:|
@@ -24,7 +24,7 @@
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.int.png)
 
 
-* test put(int,int)
+* test contains(int)
 
 | Set type                      |   50k   |   100k  |   500k    |  1000k  |
 | ----------------------------- |--------:| -------:|----------:|--------:|
@@ -46,3 +46,24 @@
 | Trove_TIntHashSet             |    66.4 |   122.1 |    609.4 |  1,191.5 |
 
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.int.png)
+
+* test remove(int)
+
+| Set type                      |   50k   |   100k  |   500k   |   1000k  |
+| ----------------------------- |--------:| -------:|---------:|---------:|
+| Fastutil_IntRBTreeSet         | 2,737.9 | 6,763.5 | 29,414.4 | 59,699.2 |
+| Fastutil_IntAVLTreeSet        | 2,140.6 | 6,019.9 | 23,351.5 | 48,383.2 |
+| Oracle_TreeSet                | 1,205.6 | 2,513.4 | 16,547.8 | 31,410.6 |
+| Eclipse_IntHashSet            |   419.5 |   870.2 |  6,283.0 | 16,777.2 |
+| Fastutil_IntOpenHashBigSet    |   172.6 |   407.1 |  3,313.9 |  9,381.8 |
+| Koloboke_MutableLHashIntSet   |   188.1 |   380.8 |  2,680.6 |  8,583.2 |
+| Koloboke_MutableQHashIntSet   |   198.3 |   353.9 |  4,395.7 |  7,747.8 |
+| HPPC_IntHashSet               |   157.1 |   346.4 |  2,441.5 |  7,086.4 |
+| Fastutil_IntLinkedOpenHashSet |   112.3 |   246.0 |  1,582.6 |  6,147.2 |
+| HPPC_IntScatterSet            |   115.0 |   254.4 |  1,624.8 |  5,134.5 |
+| Fastutil_IntOpenHashSet       |   103.4 |   242.6 |  1,631.4 |  4,673.4 |
+| Trove_TIntHashSet             |   159.0 |   315.5 |  1,499.7 |  2,967.6 |
+| Oracle_LinkedHashSet          |    75.1 |   148.3 |    762.7 |  1,569.8 |
+| Oracle_HashSet                |    74.8 |   145.0 |    733.9 |  1,564.4 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.int.png)
