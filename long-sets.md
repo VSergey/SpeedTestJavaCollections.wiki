@@ -21,7 +21,7 @@
 | Oracle_HashSet                  | 1,517.0 |  3,067.2 |  15,844.0 |  32,300.0 |
 | Trove_TLongHashSet              |   884.3 |  1,810.2 |  11,138.7 |  21,581.0 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.long.png)
+![Test add](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.long.png)
 
 * test contains(long)
 
@@ -30,7 +30,7 @@
 
 
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.long.png)
+![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.long.png)
 
 * test remove(long)
 
@@ -39,4 +39,4 @@
 
 
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.long.png)
+![Test remove](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.long.png)
