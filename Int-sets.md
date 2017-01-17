@@ -22,3 +22,27 @@
 | Trove_TIntHashSet             |   805.3 |  1,607.0 | 1 0,051.9 |  20,574.2 |
 
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.int.png)
+
+
+* test put(int,int)
+
+| Set type                      |   50k   |   100k  |   500k    |  1000k  |
+| ----------------------------- |--------:| -------:|----------:|--------:|
+| Fastutil_IntRBTreeSet         | 1,595.0 | 5,457.5 | 21,426.6 | 41,690.5 |
+| Fastutil_IntAVLTreeSet        | 1,631.8 | 5,468.2 | 21,287.6 | 41,104.3 |
+| Oracle_TreeSet                | 1,245.5 | 2,675.1 | 15,241.4 | 31,114.4 |
+| Oracle_HashSet                |   166.7 |   323.4 |  4,990.1 | 10,067.8 |
+| Oracle_LinkedHashSet          |   184.2 |   398.1 |  3,998.4 |  8,595.0 |
+| Eclipse_IntHashSet            |   137.9 |   292.0 |  2,155.3 |  5,606.3 |
+| Fastutil_IntOpenHashBigSet    |   119.5 |   291.6 |  1,849.2 |  5,013.6 |
+| HPPC_IntHashSet               |   120.1 |   242.8 |  1,567.3 |  4,150.1 |
+| HPPC_IntScatterSet            |    81.4 |   174.2 |  1,086.9 |  3,262.3 |
+| Koloboke_MutableLHashIntSet   |    74.3 |   161.5 |  1,073.3 |  3,245.6 |
+| Koloboke_UpdatableLHashIntSet |    72.2 |   158.1 |  1,037.7 |  3,234.7 |
+| Fastutil_IntOpenHashSet       |    79.3 |   165.0 |  1,003.4 |  2,973.4 |
+| Fastutil_IntLinkedOpenHashSet |    79.8 |   169.0 |    994.6 |  2,818.3 |
+| Koloboke_UpdatableQHashIntSet |    59.1 |   110.6 |  2,411.3 |  2,626.8 |
+| Koloboke_MutableQHashIntSet   |    61.8 |   121.0 |  2,599.7 |  2,410.8 |
+| Trove_TIntHashSet             |    66.4 |   122.1 |    609.4 |  1,191.5 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.int.png)
