@@ -51,19 +51,19 @@
 
 | Set type                      |   50k   |   100k  |   500k   |   1000k  |
 | ----------------------------- |--------:| -------:|---------:|---------:|
-| Fastutil_IntRBTreeSet         | 2,737.9 | 6,763.5 | 29,414.4 | 59,699.2 |
-| Fastutil_IntAVLTreeSet        | 2,140.6 | 6,019.9 | 23,351.5 | 48,383.2 |
-| Oracle_TreeSet                | 1,205.6 | 2,513.4 | 16,547.8 | 31,410.6 |
-| Eclipse_IntHashSet            |   419.5 |   870.2 |  6,283.0 | 16,777.2 |
-| Fastutil_IntOpenHashBigSet    |   172.6 |   407.1 |  3,313.9 |  9,381.8 |
-| Koloboke_MutableLHashIntSet   |   188.1 |   380.8 |  2,680.6 |  8,583.2 |
-| Koloboke_MutableQHashIntSet   |   198.3 |   353.9 |  4,395.7 |  7,747.8 |
-| HPPC_IntHashSet               |   157.1 |   346.4 |  2,441.5 |  7,086.4 |
-| Fastutil_IntLinkedOpenHashSet |   112.3 |   246.0 |  1,582.6 |  6,147.2 |
-| HPPC_IntScatterSet            |   115.0 |   254.4 |  1,624.8 |  5,134.5 |
-| Fastutil_IntOpenHashSet       |   103.4 |   242.6 |  1,631.4 |  4,673.4 |
-| Trove_TIntHashSet             |   159.0 |   315.5 |  1,499.7 |  2,967.6 |
-| Oracle_LinkedHashSet          |    75.1 |   148.3 |    762.7 |  1,569.8 |
-| Oracle_HashSet                |    74.8 |   145.0 |    733.9 |  1,564.4 |
+| Fastutil_IntRBTreeSet         | 2,159.1 | 6,040.4 | 34,162.4 | 68,987.4 |
+| Oracle_TreeSet                | 1,813.1 | 4,733.7 | 35,029.7 | 65,776.7 |
+| Fastutil_IntAVLTreeSet        | 1,711.6 | 5,228.7 | 30,084.1 | 55,306.6 |
+| Eclipse_IntHashSet            |   400.5 |   840.9 |  5,848.5 | 14,704.3 |
+| Fastutil_IntOpenHashBigSet    |   167.0 |   469.4 |  2,925.0 |  7,565.7 |
+| HPPC_IntHashSet               |   158.5 |   351.5 |  2,193.8 |  6,529.2 |
+| Fastutil_IntLinkedOpenHashSet |   113.6 |   244.8 |  1,523.7 |  5,676.1 |
+| Koloboke_MutableLHashIntSet   |   124.9 |   280.4 |  1,712.5 |  4,928.6 |
+| HPPC_IntScatterSet            |   107.9 |   251.3 |  1,534.5 |  4,205.7 |
+| Fastutil_IntOpenHashSet       |    98.0 |   246.8 |  1,519.8 |  4,118.6 |
+| Koloboke_MutableQHashIntSet   |   129.3 |   233.6 |  4,109.5 |  3,749.6 |
+| Trove_TIntHashSet             |   160.9 |   260.4 |  1,441.0 |  2,726.4 |
+| Oracle_LinkedHashSet          |    76.6 |   139.5 |    980.1 |  2,375.9 |
+| Oracle_HashSet                |    68.8 |   139.9 |    931.2 |  2,265.7 |
 
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.int.png)
