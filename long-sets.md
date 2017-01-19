@@ -2,9 +2,21 @@
 
 * test combo operations with (long)
 
-| Set type                        |   50k   |   100k   |   500k    |   1000k   |
-| ------------------------------- |--------:| --------:|----------:|----------:|
-|                                 |         |          |           |           | 
+| Set type                        |    50k   |   100k   |   500k    |   1000k   |
+| ------------------------------- |---------:| --------:|----------:|----------:|
+| Fastutil_LongLinkedOpenHashSet  |  5,314.6 | 12,940.1 | 160,865.0 | 452,926.6 |
+| Fastutil_LongRBTreeSet          | 12,033.3 | 28,195.8 | 176,162.3 | 393,484.6 |
+| Fastutil_LongAVLTreeSet         |  9,022.2 | 19,599.1 | 126,697.9 | 282,035.6 |
+| Fastutil_LongOpenHashBigSet     |  4,213.2 |  9,175.0 |  54,461.1 | 129,622.4 |
+| Koloboke_MutableLongSetQ        |  3,920.4 |  8,112.4 |  45,242.1 | 108,330.4 |
+| HPPC_LongHashSet                |  3,880.4 |  7,982.7 |  41,454.4 | 101,423.8 |
+| Eclipse_LongHashSet             |  3,081.6 |  6,792.0 |  35,906.1 |  95,625.4 |
+| HPPC_LongScatterSet             |  2,915.4 |  6,489.9 |  36,674.8 |  85,869.6 |
+| Koloboke_MutableLongSetL        |  2,888.1 |  5,880.9 |  33,178.2 |  81,944.2 |
+| Fastutil_LongOpenHashSet        |  2,969.5 |  6,232.8 |  34,730.6 |  80,875.0 |
+| Oracle_LinkedHashSet            |  2,519.0 |  4,878.2 |  30,125.6 |  61,183.8 |
+| Oracle_HashSet                  |  1,921.2 |  4,349.4 |  24,787.0 |  52,470.4 |
+| Trove_TLongHashSet              |  1,588.4 |  3,095.3 |  18,291.3 |  39,251.5 |
 
 ![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.combo.long.png)
 
