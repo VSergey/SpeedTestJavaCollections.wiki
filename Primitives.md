@@ -1,8 +1,8 @@
-## 1. Test maps
+## 1. Test of maps
 
 * [int,int maps](Int maps)
 
-## 2. Test sets
+## 2. Test of sets
 
 * [int sets](Int sets)
 
@@ -10,7 +10,7 @@
 
 
 
-## 3. Hard test sets
+## 3. Hard test of sets
 
 * [int sets hard test](Int sets hard test)
 
