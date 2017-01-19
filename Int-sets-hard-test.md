@@ -2,7 +2,7 @@
 
 * test combo operations with (int)
 
-| Set type                     |  1M   |  125M   |
+| Set type                     |  1M   |   25M   |
 | ---------------------------- |------:| -------:|
 | Oracle_LinkedHashSet         | 364.6 | 5,804.5 |
 | Fastutil_IntOpenHashBigSet   | 673.5 | 4,431.9 |
