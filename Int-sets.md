@@ -1,6 +1,6 @@
 ## Test (int) sets
 
-* test add(int)
+* test combo operations with (int)
 
 | Set type                      |   50k    |   100k   |   500k    |   1000k   |
 | ----------------------------- |---------:| --------:|----------:|----------:|
