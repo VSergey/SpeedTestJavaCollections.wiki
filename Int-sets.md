@@ -2,6 +2,27 @@
 
 * test add(int)
 
+| Set type                      |   50k    |   100k   |   500k    |   1000k   |
+| ----------------------------- |---------:| --------:|----------:|----------:|
+| Fastutil_IntRBTreeSet         | 12,420.9 | 27,239.6 | 175,728.8 | 402,510.8 |
+| Fastutil_IntLinkedOpenHashSet |  4,582.8 | 10,876.1 | 130,430.6 | 382,064.6 |
+| Oracle_TreeSet                |  8,546.3 | 20,570.7 | 149,657.0 | 345,217.4 |
+| Fastutil_IntAVLTreeSet        | 11,377.6 | 24,824.4 | 137,910.6 | 305,183.0 |
+| Fastutil_IntOpenHashBigSet    |  4,221.1 |  8,866.7 |  42,829.9 |  96,972.1 |
+| HPPC_IntHashSet               |  3,137.2 |  6,637.5 |  33,069.6 |  78,625.5 |
+| Eclipse_IntHashSet            |  2,897.8 |  5,862.3 |  29,828.7 |  68,598.7 |
+| Oracle_LinkedHashSet          |  2,077.3 |  4,240.1 |  26,969.4 |  59,982.2 |
+| HPPC_IntScatterSet            |  2,313.4 |  5,270.6 |  26,132.0 |  58,280.6 |
+| Koloboke_MutableLHashIntSet   |  2,424.0 |  4,920.0 |  24,567.1 |  58,071.2 |
+| Fastutil_IntOpenHashSet       |  2,415.1 |  5,469.7 |  26,774.4 |  57,064.4 |
+| Koloboke_MutableQHashIntSet   |  2,945.9 |  4,571.2 |  31,286.0 |  52,655.3 |
+| Oracle_HashSet                |  1,891.8 |  3,698.8 |  23,441.3 |  47,790.2 |
+| Trove_TIntHashSet             |  1,419.4 |  2,748.7 |  16,619.9 |  33,147.4 |
+
+![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.combo.int.png)
+
+* test add(int)
+
 | Set type                      |   50k   |   100k   |   500k    |   1000k   |
 | ----------------------------- |--------:| --------:|----------:|----------:|
 | Fastutil_IntRBTreeSet         | 9,154.0 | 21,174.8 | 135,262.6 | 306,072.6 |
@@ -21,7 +42,7 @@
 | Oracle_HashSet                | 1,384.5 |  2,781.2 |  14,933.4 |  28,502.5 |
 | Trove_TIntHashSet             |   805.3 |  1,607.0 | 1 0,051.9 |  20,574.2 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.int.png)
+![Test add](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.int.png)
 
 
 * test contains(int)
@@ -45,7 +66,7 @@
 | Koloboke_MutableQHashIntSet   |    61.8 |   121.0 |  2,599.7 |  2,410.8 |
 | Trove_TIntHashSet             |    66.4 |   122.1 |    609.4 |  1,191.5 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.int.png)
+![Test contains](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.int.png)
 
 * test remove(int)
 
@@ -66,7 +87,7 @@
 | Oracle_LinkedHashSet          |    76.6 |   139.5 |    980.1 |  2,375.9 |
 | Oracle_HashSet                |    68.8 |   139.9 |    931.2 |  2,265.7 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.int.png)
+![Test remove](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.int.png)
 
 * test iterate(int)
 
@@ -89,4 +110,4 @@
 | Koloboke_MutableQHashIntSet   |   114.9 |   152.6 |  1,162.5 |  2,292.6 |
 | Koloboke_UpdatableQHashIntSet |   111.7 |   156.5 |  1,166.6 |  2,100.3 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.iterate.int.png)
+![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.iterate.int.png)
