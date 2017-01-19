@@ -16,3 +16,7 @@
 | Trove_TIntHashSet            | 150.1 |   693.5 |
 
 ![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.hard.combo.int.png)
+
+![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.hard.combo.1M.int.png)
+
+![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.hard.combo.25M.int.png)
