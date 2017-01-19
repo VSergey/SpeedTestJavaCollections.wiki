@@ -67,7 +67,7 @@
 
 ![Test remove](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.remove.long.png)
 
-* test remove(long)
+* test iterate(long)
 
 | Set type                       |   50k   |   100k  |   500k   |   1000k  |
 | ------------------------------ |--------:| -------:|---------:|---------:|
