@@ -27,22 +27,22 @@
 
 | Set type                       |   50k   |   100k  |   500k   |   1000k  |
 | ------------------------------ |--------:| -------:|---------:|---------:|
-| Fastutil_LongRBTreeSet         | 1,542.9 | 5,151.5 | 16,414.6 | 31,883.9 |
-| Oracle_TreeSet                 | 1,243.0 | 2,668.0 | 15,159.6 | 30,946.2 |
-| Eclipse_LongHashSet            |   183.1 |   388.5 |  3,252.7 |  9,820.1 |
-| Oracle_HashSet                 |   143.3 |   325.9 |  3,829.4 |  8,527.0 |
-| Fastutil_LongOpenHashBigSet    |   143.8 |   323.0 |  2,651.5 |  7,762.1 |
-| Koloboke_MutableLongSetQ       |   170.5 |   369.2 |  2,819.9 |  7,657.7 |
-| Koloboke_UpdatableLongSetL     |   182.1 |   388.7 |  2,647.1 |  7,425.5 |
-| Oracle_LinkedHashSet           |   147.4 |   393.8 |  3,710.3 |  7,184.0 |
-| HPPC_LongHashSet               |   131.2 |   279.9 |  2,046.5 |  6,673.0 |
-| Fastutil_LongOpenHashSet       |   101.2 |   220.2 |  1,858.1 |  6,027.8 |
-| HPPC_LongScatterSet            |   111.3 |   243.1 |  2,131.9 |  5,900.1 |
-| Koloboke_UpdatableLongSetQ     |    94.9 |   208.6 |  1,751.8 |  5,769.8 |
-| Koloboke_MutableLongSetL       |    91.0 |   218.2 |  1,872.6 |  5,450.7 |
-| Trove_TLongHashSet             |    65.2 |   142.8 |    693.3 |  1,380.2 |
-| Fastutil_LongLinkedOpenHashSet |    25.9 |    47.4 |    237.4 |    490.6 |
-| Fastutil_LongAVLTreeSet        |     5.1 |    10.7 |     51.9 |    103.8 |
+| Fastutil_LongAVLTreeSet        | 1,586.7 | 5,534.3 | 28,982.4 | 58,368.5 |
+| Fastutil_LongRBTreeSet         | 1,636.5 | 6,155.0 | 29,640.4 | 58,133.9 |
+| Oracle_TreeSet                 | 1,195.1 | 2,794.5 | 15,421.4 | 32,351.9 |
+| Oracle_HashSet                 |   146.5 |   332.1 |  3,792.6 |  8,398.0 |
+| Eclipse_LongHashSet            |   174.9 |   363.7 |  2,717.6 |  8,007.1 |
+| Koloboke_MutableLongSetQ       |   197.7 |   398.3 |  2,356.6 |  7,902.5 |
+| Fastutil_LongOpenHashBigSet    |   134.8 |   320.4 |  2,385.4 |  7,598.5 |
+| Koloboke_UpdatableLongSetL     |   204.0 |   406.7 |  2,418.0 |  7,005.9 |
+| Oracle_LinkedHashSet           |   167.8 |   390.7 |  3,330.0 |  6,746.9 |
+| HPPC_LongHashSet               |   130.3 |   272.3 |  2,072.2 |  6,740.6 |
+| HPPC_LongScatterSet            |   109.5 |   239.9 |  2,143.8 |  6,041.2 |
+| Fastutil_LongOpenHashSet       |   104.2 |   225.0 |  1,872.6 |  5,960.8 |
+| Koloboke_MutableLongSetL       |    94.1 |   211.3 |  1,825.2 |  5,770.2 |
+| Fastutil_LongLinkedOpenHashSet |    98.8 |   220.4 |  1,811.1 |  5,679.6 |
+| Koloboke_UpdatableLongSetQ     |    92.0 |   211.0 |  1,810.6 |  5,519.0 |
+| Trove_TLongHashSet             |    69.7 |   134.6 |    656.5 |  1,360.6 |
 
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.contains.long.png)
 
