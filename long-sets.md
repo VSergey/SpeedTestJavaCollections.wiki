@@ -1,5 +1,13 @@
 ## Test (long) sets
 
+* test combo operations with (long)
+
+| Set type                        |   50k   |   100k   |   500k    |   1000k   |
+| ------------------------------- |--------:| --------:|----------:|----------:|
+|                                 |         |          |           |           | 
+
+![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.combo.long.png)
+
 * test add(long)
 
 | Set type                        |   50k   |   100k   |   500k    |   1000k   |
