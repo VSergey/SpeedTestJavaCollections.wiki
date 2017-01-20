@@ -146,7 +146,7 @@
 | Koloboke_UpdatableQHashIntSet |   452,880 |   907,520 |  3,654,800 |  7,343,936 |
 | Oracle_array                  |   200,016 |   400,016 |  2,000,016 |  4,000,016 |
 
-![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.int.png)
+![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.int.png)
 
 if take memory size of Oracle_array by 100% we can make related size values in %
 
@@ -170,7 +170,7 @@ if take memory size of Oracle_array by 100% we can make related size values in %
 | Koloboke_UpdatableQHashIntSet |  226.4% |  226.9% |  182.7% |  183.6% |
 | Oracle_array                  |  100.0% |  100.0% |  100.0% |  100.0% |
 
-![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.pst.int.png)
+![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.pst.int.png)
 
 * test count of objects allocation in sets (int)
 
