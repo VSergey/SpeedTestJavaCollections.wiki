@@ -114,6 +114,18 @@
 
 * test memory utilization in sets (int)
 
+> Running 64-bit HotSpot VM.
+
+> Using compressed oop with 3-bit shift.
+
+> Using compressed klass with 3-bit shift.
+
+> Objects are 8 bytes aligned.
+
+> Field sizes by type: 4, 1, 1, 2, 2, 4, 4, 8, 8 [bytes]
+
+> Array element sizes: 4, 1, 1, 2, 2, 4, 4, 8, 8 [bytes]
+
 | Set type                      |    50k    |    100k   |    500k    |     1M     |
 | ----------------------------- |----------:| ---------:|-----------:|-----------:|
 | Oracle_LinkedHashSet          | 3,324,392 | 6,648,680 | 32,194,408 | 64,388,712 |
