@@ -66,3 +66,25 @@ if take memory size of Oracle_array by 100% we can make related size values in %
 | Oracle_array                  |  100.0% |  100.0% |
 
 ![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.hard.memory.int.png)
+
+* test count of objects allocation in sets (int)
+
+| Set type                      |    1M     |    25M     |
+| ----------------------------- |----------:| ----------:|
+| Oracle_LinkedHashSet          | 2,000,004 | 10,000,004 |
+| Oracle_HashSet                | 2,000,004 | 10,000,004 |
+| Oracle_TreeSet                | 2,000,003 | 10,000,003 |
+| Fastutil_IntRBTreeSet         | 1,000,003 |  5,000,003 |
+| Fastutil_IntAVLTreeSet        | 1,000,002 |  5,000,002 |
+| Fastutil_IntLinkedOpenHashSet |         3 |          3 |
+| Trove_TIntHashSet             |         3 |          3 |
+| Koloboke_MutableLHashIntSet   |         8 |          8 |
+| Koloboke_UpdatableLHashIntSe  |         8 |          8 |
+| HPPC_IntHashSet               |         4 |          4 |
+| Fastutil_IntOpenHashBigSet    |         3 |          3 |
+| HPPC_IntScatterSet            |         3 |          3 |
+| Fastutil_IntOpenHashSet       |         2 |          2 |
+| Eclipse_IntHashSet            |         2 |          2 |
+| Koloboke_MutableQHashIntSet   |         8 |          8 |
+| Koloboke_UpdatableQHashIntSe  |         8 |          8 |
+| Oracle_array                  |         1 |          1 |
