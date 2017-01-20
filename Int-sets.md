@@ -111,3 +111,51 @@
 | Koloboke_UpdatableQHashIntSet |   111.7 |   156.5 |  1,166.6 |  2,100.3 |
 
 ![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.iterate.int.png)
+
+* test memory utilization in sets (int)
+
+| Set type                      |    50k    |    100k   |    500k    |     1M     |
+| ----------------------------- |----------:| ---------:|-----------:|-----------:|
+| Oracle_LinkedHashSet          | 3,324,392 | 6,648,680 | 32,194,408 | 64,388,712 |
+| Oracle_HashSet                | 2,924,384 | 5,848,672 | 28,194,400 | 56,388,704 |
+| Oracle_TreeSet                | 2,800,080 | 5,600,080 | 28,000,080 | 56,000,080 |
+| Fastutil_IntRBTreeSet         | 1,600,400 | 3,200,400 | 16,000,400 | 32,000,400 |
+| Fastutil_IntAVLTreeSet        | 1,600,104 | 3,200,104 | 16,000,104 | 32,000,104 |
+| Fastutil_IntLinkedOpenHashSet | 1,572,968 | 3,145,832 | 12,583,016 | 25,165,928 |
+| Trove_TIntHashSet             |   514,480 | 1,028,888 |  8,231,280 | 16,462,544 |
+| Koloboke_MutableLHashIntSet   |   524,528 | 1,048,816 |  4,194,544 |  8,388,848 |
+| Koloboke_UpdatableLHashIntSet |   524,528 | 1,048,816 |  4,194,544 |  8,388,848 |
+| HPPC_IntHashSet               |   524,400 | 1,048,688 |  4,194,416 |  8,388,720 |
+| Fastutil_IntOpenHashBigSet    |   524,392 | 1,048,680 |  4,194,408 |  8,388,712 |
+| HPPC_IntScatterSet            |   524,376 | 1,048,664 |  4,194,392 |  8,388,696 |
+| Fastutil_IntOpenHashSet       |   524,352 | 1,048,640 |  4,194,368 |  8,388,672 |
+| Eclipse_IntHashSet            |   524,344 | 1,048,632 |  4,194,360 |  8,388,664 |
+| Koloboke_MutableQHashIntSet   |   452,896 |   907,536 |  3,654,816 |  7,343,952 |
+| Koloboke_UpdatableQHashIntSet |   452,880 |   907,520 |  3,654,800 |  7,343,936 |
+| Oracle_array                  |   200,016 |   400,016 |  2,000,016 |  4,000,016 |
+
+![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.int.png)
+
+if take memory size of Oracle_array by 100% we can make related size values in %
+
+| Set type                      |   50k   |   100k  |  500k   |   1M    |
+| ----------------------------- |--------:| -------:|--------:|--------:|
+| Oracle_LinkedHashSet          | 1662.1% | 1662.1% | 1609.7% | 1609.7% |
+| Oracle_HashSet                | 1462.1% | 1462.1% | 1409.7% | 1409.7% |
+| Oracle_TreeSet                | 1399.9% | 1400.0% | 1400.0% | 1400.0% |
+| Fastutil_IntRBTreeSet         |  800.1% |  800.1% |  800.0% |  800.0% |
+| Fastutil_IntAVLTreeSet        |  800.0% |  800.0% |  800.0% |  800.0% |
+| Fastutil_IntLinkedOpenHashSet |  786.4% |  786.4% |  629.1% |  629.1% |
+| Trove_TIntHashSet             |  257.2% |  257.2% |  411.6% |  411.6% |
+| Koloboke_MutableLHashIntSet   |  262.2% |  262.2% |  209.7% |  209.7% |
+| Koloboke_UpdatableLHashIntSet |  262.2% |  262.2% |  209.7% |  209.7% |
+| HPPC_IntHashSet               |  262.2% |  262.2% |  209.7% |  209.7% |
+| Fastutil_IntOpenHashBigSet    |  262.2% |  262.2% |  209.7% |  209.7% |
+| HPPC_IntScatterSet            |  262.2% |  262.2% |  209.7% |  209.7% |
+| Fastutil_IntOpenHashSet       |  262.2% |  262.1% |  209.7% |  209.7% |
+| Eclipse_IntHashSet            |  262.2% |  262.1% |  209.7% |  209.7% |
+| Koloboke_MutableQHashIntSet   |  226.4% |  226.9% |  182.7% |  183.6% |
+| Koloboke_UpdatableQHashIntSet |  226.4% |  226.9% |  182.7% |  183.6% |
+| Oracle_array                  |  100.0% |  100.0% |  100.0% |  100.0% |
+
+![Test iterate](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.memory.pst.int.png)
