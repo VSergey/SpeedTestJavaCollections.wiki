@@ -21,7 +21,7 @@
 
 ![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.hard.combo.25M.int.png)
 
-* test memory utilization in bytes of sets (int)
+* test memory utilization in bytes for sets (int)
 
 | Set type                      |     1M     |     25M     |
 | ----------------------------- |-----------:| -----------:|
