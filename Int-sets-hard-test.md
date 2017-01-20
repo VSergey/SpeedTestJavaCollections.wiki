@@ -35,7 +35,7 @@
 
 > Array element sizes: 4, 1, 1, 2, 2, 4, 4, 8, 8 [bytes]
 
-| Set type                      |     1M     |     25M     |
+| Set type                      |     1M     |      5M     |
 | ----------------------------- |-----------:| -----------:|
 | Oracle_LinkedHashSet          | 64,388,712 | 313,554,536 |
 | Oracle_HashSet                | 56,388,704 | 273,554,528 |
@@ -57,7 +57,7 @@
 
 if take memory size of Oracle_array by 100% we can make related size values in %
 
-| Set type                      |   1M    |   25M   |
+| Set type                      |   1M    |    5M   |
 | ----------------------------- |--------:| -------:|
 | Oracle_LinkedHashSet          | 1609.7% | 1567.8% |
 | Oracle_HashSet                | 1409.7% | 1367.8% |
@@ -81,7 +81,7 @@ if take memory size of Oracle_array by 100% we can make related size values in %
 
 * test count of objects allocation in sets (int)
 
-| Set type                      |    1M     |    25M     |
+| Set type                      |    1M     |     5M     |
 | ----------------------------- |----------:| ----------:|
 | Oracle_LinkedHashSet          | 2,000,004 | 10,000,004 |
 | Oracle_HashSet                | 2,000,004 | 10,000,004 |
