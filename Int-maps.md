@@ -17,17 +17,20 @@
 
 * test get(int)
 
-| Map type                      | 50k   | 100k  |  500k   |  1000k  |
-| ----------------------------- |------:| -----:|--------:|--------:|
-| Hppc_IntIntHashMap            | 160.1 | 318.3 | 3,014.3 | 9,101.1 |
-| Oracle_LinkedMap              | 152.7 | 354.9 | 3,975.8 | 8,134.7 |
-| Oracle_HashMap                | 150.0 | 325.1 | 3,797.5 | 7,968.3 |
-| Hppc_IntIntScatterMap         | 117.2 | 245.7 | 2,123.0 | 6,424.3 |
-| FastUtil_IntLinkedOpenHashMap | 98.1  | 217.3 | 2,045.3 | 6,398.4 |
-| FastUtil_IntOpenHashMap       | 100.2 | 215.9 | 1,974.1 | 6,358.2 |
-| Koloboke_HashIntIntMap        | 77.2  | 168.2 | 1,268.0 | 4,374.3 |
-| Trove_TIntIntHashMap          | 66.5  | 135.9 | 667.9   | 1,341.3 |
-| Eclipse_IntIntHashMap         | 41.2  | 80.7  | 411.7   | 872.3   |
+| Map type                      |   50k   |  100k   |   500k   |   1000k  |
+| ----------------------------- |--------:| -------:|---------:|---------:|
+| Oracle_TreeMap                | 1,258.2 | 2,623.7 | 15,176.8 | 31,686.9 |
+| FastUtil_Int2IntAVLTreeMap    | 1,028.1 | 2,094.3 | 11,716.4 | 24,186.5 |
+| FastUtil_Int2IntRBTreeMap     | 1,035.3 | 2,128.2 | 12,046.8 | 23,978.2 |
+| Hppc_IntIntHashMap            |   161.6 |   332.4 |  2,950.8 |  9,799.6 |
+| Oracle_HashMap                |   152.8 |   334.3 |  4,246.0 |  8,302.6 |
+| Oracle_LinkedMap              |   155.0 |   457.1 |  3,972.3 |  7,933.3 |
+| Hppc_IntIntScatterMap         |   107.8 |   219.6 |  2,135.5 |  6,980.1 |
+| FastUtil_IntOpenHashMap       |   106.0 |   220.9 |  2,154.9 |  6,793.1 |
+| FastUtil_IntLinkedOpenHashMap |   104.8 |   217.6 |  2,037.2 |  6,616.2 |
+| Koloboke_HashIntIntMap        |    78.7 |   177.0 |  1,375.3 |  4,901.5 |
+| Trove_TIntIntHashMap          |    68.1 |   131.0 |    687.1 |  1,415.9 |
+| Eclipse_IntIntHashMap         |    52.4 |   109.3 |    541.0 |  1,174.7 |
 
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.get.int.png)
 
