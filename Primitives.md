@@ -1,14 +1,14 @@
 ## 1. Test of maps
 
-* [<int,int> maps](Int maps)
-* [<int,double> maps](Int double maps)
-* [<int,Object> maps](Int Object maps)
-* [<long,long> maps](Long maps)
-* [<long,double> maps](Long double maps)
-* [<long,Object> maps](Long Object maps)
-* [<Object,int> maps](Object int maps)
-* [<Object,long> maps](Object long maps)
-* [<Object,double> maps](Object double maps)
+* [maps (int,int)](Int maps)
+* [maps (int,double)](Int double maps)
+* [maps (int,Object)](Int Object maps)
+* [maps (long,long)](Long maps)
+* [maps (long,double)](Long double maps)
+* [maps (long,Object)](Long Object maps)
+* [maps (Object,int)](Object int maps)
+* [maps (Object,long)](Object long maps)
+* [maps (Object,double)](Object double maps)
 
 ## 2. Test of sets
 
