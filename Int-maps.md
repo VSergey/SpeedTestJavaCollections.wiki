@@ -1,6 +1,6 @@
 ##Test (int,int) maps
 
-* test put(int,int)
+* test combo(int,int)
 
 | Map type                      |    50k   |   100k   |    500k   |    1M     |
 | ----------------------------- |---------:| --------:|----------:|----------:|
@@ -17,7 +17,7 @@
 | Trove_TIntIntHashMap          |  1,905.0 |  3,765.5 |  22,961.3 |  47,349.1 |
 | Eclipse_IntIntHashMap         |  1,099.7 |  2,221.7 |   9,636.7 |  19,508.1 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.combo.int.int.png)
+![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.combo.int.int.png)
 
 * test put(int,int)
 
@@ -74,7 +74,7 @@
 | Oracle_HashMap                |    67.4 |   125.1 |    380.3 |    618.8 |  1,008.2 |  1,348.4 |
 | Oracle_LinkedMap              |    68.7 |   126.5 |    381.4 |    601.3 |  1,003.0 |  1,301.1 |
 
-![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.remove.int.png)
+![Test remove](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.remove.int.png)
 
 * test memory utilization in maps(int,int)
 
