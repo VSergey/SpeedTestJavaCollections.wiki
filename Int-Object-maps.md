@@ -39,6 +39,44 @@
 
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.put.int.object.png)
 
+* test get(int,Object)
+
+| Map type                             |   50k   |  100k   |   500k   |   1M     |
+| ------------------------------------ |:-------:|:-------:|:--------:|:--------:|
+| Oracle_TreeMap                       | 1,238.1 | 2,860.0 | 23,931.1 | 42,369.0 |
+| FastUtil_Int2ObjectAVLTreeMap        | 1,157.4 | 2,444.2 | 13,986.2 | 35,300.8 |
+| FastUtil_Int2ObjectRBTreeMap         | 1,180.1 | 2,686.8 | 16,852.4 | 32,168.2 |
+| Hppc_IntObjectHashMap                |   289.7 |   615.3 |  7,820.7 | 18,598.2 |
+| Koloboke_MutableHashIntObjMap        |   232.9 |   511.8 |  6,271.7 | 17,147.6 |
+| FastUtil_Int2ObjectLinkedOpenHashMap |   201.7 |   451.2 |  6,234.9 | 15,111.2 |
+| FastUtil_Int2ObjectOpenHashMap       |   209.2 |   431.1 |  6,308.2 | 14,868.2 |
+| Hppc_IntObjectScatterMap             |   228.7 |   436.7 |  6,214.3 | 14,421.9 |
+| Oracle_LinkedHashMap                 |   213.5 |   637.9 |  5,757.3 | 14,052.4 |
+| Oracle_HashMap                       |   212.4 |   488.7 |  5,699.4 | 13,063.0 |
+| Eclipse_IntObjectHashMap             |   126.2 |   246.3 |  2,476.2 |  7,112.0 |
+| Trove_TIntObjectHashMap              |   164.9 |   305.3 |  3,190.6 |  6,788.8 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.get.int.object.png)
+
+* test remove(int,Object)
+
+| Map type                             |   50k   |  100k   |   500k   |    1M    |
+| ------------------------------------ |:-------:|:-------:|:--------:|:--------:|
+| FastUtil_Int2ObjectRBTreeMap         | 1,786.6 | 3,611.0 | 20,626.3 | 42,175.8 |
+| Oracle_TreeMap                       | 1,246.6 | 2,815.0 | 17,858.2 | 35,599.7 |
+| FastUtil_Int2ObjectAVLTreeMap        | 1,290.2 | 2,638.4 | 15,558.9 | 32,407.8 |
+| Eclipse_IntObjectHashMap             |   733.0 | 1,520.0 | 10,211.9 | 25,377.3 |
+| Hppc_IntObjectHashMap                |   173.8 |   348.9 |  2,198.7 |  5,542.4 |
+| FastUtil_Int2ObjectLinkedOpenHashMap |   156.6 |   240.9 |  1,604.3 |  5,422.1 |
+| FastUtil_Int2ObjectOpenHashMap       |    99.9 |   238.3 |  1,438.4 |  5,095.5 |
+| Koloboke_MutableHashIntObjMap        |   121.1 |   280.8 |  1,704.8 |  4,810.8 |
+| Hppc_IntObjectScatterMap             |    99.4 |   251.1 |  1,488.1 |  4,297.5 |
+| Trove_TIntObjectHashMap              |   160.4 |   319.7 |  1,431.3 |  3,023.3 |
+| Oracle_LinkedHashMap                 |    67.2 |   126.9 |    638.6 |  1,393.8 |
+| Oracle_HashMap                       |    67.3 |   132.3 |    645.9 |  1,319.1 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.remove.int.object.png)
+
 * test memory utilization in maps(int,object)
 
 > Running 64-bit HotSpot VM.
