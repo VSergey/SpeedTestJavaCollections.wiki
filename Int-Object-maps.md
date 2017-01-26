@@ -1,22 +1,22 @@
-##Test (int,String) maps
+##Test (int,Object) maps
 
-* test put(int,String)
+* test put(int,Object)
 
-| Map type                             |    50k   |   100k   |  500k     |  1M       |
-| ------------------------------------ |:--------:|:--------:|:---------:|:---------:|
-| FastUtil_Int2ObjectLinkedOpenHashMap |  6,636.4 | 16,587.9 | 161,365.8 | 469,378.2 |
-| FastUtil_Int2ObjectRBTreeMap         | 12,027.3 | 27,336.4 | 156,281.8 | 335,796.2 |
-| Oracle_TreeMap                       | 10,674.3 | 24,215.8 | 146,027.9 | 318,288.5 |
-| FastUtil_Int2ObjectAVLTreeMap        |  9,644.9 | 20,054.7 | 129,815.0 | 277,332.0 |
-| Hppc_LongLongHashMap                 |  5,164.7 | 11,614.4 |  64,372.4 | 158,279.1 |
-| Koloboke_MutableHashIntObjMap        |  4,182.5 |  9,440.3 |  57,833.7 | 142,011.1 |
-| Koloboke_UpdatableHashIntObjMap      |  4,251.4 |  9,265.0 |  55,817.8 | 136,132.4 |
-| Hppc_LongLongScatterMap              |  4,349.6 |  9,379.9 |  55,273.7 | 131,633.6 |
-| FastUtil_Int2ObjectOpenHashMap       |  4,453.9 |  9,467.6 |  55,791.5 | 130,320.1 |
-| Oracle_LinkedHashMap                 |  3,867.4 |  8,636.7 |  45,856.9 |  96,061.4 |
-| Oracle_HashMap                       |  3,650.9 |  7,319.9 |  40,645.4 |  86,956.6 |
-| Trove_TIntObjectHashMap              |  3,421.4 |  7,014.7 |  38,120.2 |  79,436.3 |
-| Eclipse_IntObjectHashMap             |  3,135.3 |  6,625.5 |  32,653.8 |  67,396.8 |
+| Map type                             |   50k   |   100k   |    500k   |    1M     |
+| ------------------------------------ |:-------:|:--------:|:---------:|:---------:|
+| FastUtil_Int2ObjectLinkedOpenHashMap | 4,318.9 | 12,204.4 | 140,453.3 | 391,637.8 |
+| FastUtil_Int2ObjectRBTreeMap         | 9,947.7 | 22,156.2 | 131,008.8 | 287,620.4 |
+| Oracle_TreeMap                       | 8,294.3 | 17,977.4 | 119,053.5 | 256,436.7 |
+| FastUtil_Int2ObjectAVLTreeMap        | 8,143.8 | 16,867.2 | 104,302.5 | 216,766.9 |
+| Hppc_IntObjectHashMap                | 2,942.7 |  6,539.4 |  34,471.5 |  92,470.5 |
+| Koloboke_UpdatableHashIntObjMap      | 2,344.3 |  4,791.4 |  25,500.6 |  62,816.7 |
+| Koloboke_MutableHashIntObjMap        | 2,282.7 |  4,933.5 |  26,008.0 |  62,536.7 |
+| Hppc_IntObjectScatterMap             | 2,233.9 |  4,971.6 |  25,206.2 |  58,428.0 |
+| FastUtil_Int2ObjectOpenHashMap       | 2,262.8 |  4,954.1 |  25,770.9 |  58,424.0 |
+| Oracle_LinkedHashMap                 | 1,983.3 |  3,881.2 |  22,159.0 |  44,516.7 |
+| Oracle_HashMap                       | 1,458.6 |  3,347.4 |  15,881.1 |  35,134.7 |
+| Trove_TIntObjectHashMap              | 1,231.6 |  2,497.4 |  15,601.6 |  32,366.9 |
+| Eclipse_IntObjectHashMap             | 1,200.8 |  2,545.3 |  10,941.3 |  24,082.9 |
 
 ![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.put.int.object.png)
 
@@ -34,40 +34,62 @@
 
 > Array element sizes: 4, 1, 1, 2, 2, 4, 4, 8, 8 [bytes]
 
-| Map type                             |    50k    |    100k    |    500k    |     1M      |
-| ------------------------------------ |:---------:|:----------:|:----------:|:-----------:|
-| Oracle_LinkedHashMap                 | 6,044,360 | 12,168,648 | 60,114,376 | 120,308,680 |
-| Oracle_HashMap                       | 5,644,352 | 11,368,640 | 56,114,368 | 112,308,672 |
-| Oracle_TreeMap                       | 5,520,048 | 11,120,048 | 55,920,048 | 111,920,048 |
-| FastUtil_Int2ObjectLinkedOpenHashMap | 4,817,296 |  9,714,448 | 44,697,360 |  89,474,576 |
-| FastUtil_Int2ObjectRBTreeMap         | 4,320,416 |  8,720,416 | 43,920,416 |  87,920,416 |
-| FastUtil_Int2ObjectAVLTreeMap        | 4,320,128 |  8,720,128 | 43,920,128 |  87,920,128 |
-| Trove_TIntObjectHashMap              | 3,646,040 |  7,371,976 | 42,736,280 |  85,552,552 |
-| Koloboke_MutableHashIntObjMap        | 3,768,832 |  7,617,408 | 36,308,864 |  72,697,472 |
-| Koloboke_UpdatableHashIntObjMap      | 3,768,832 |  7,617,408 | 36,308,864 |  72,697,472 |
-| Hppc_LongLongHashMap                 | 3,768,720 |  7,617,296 | 36,308,752 |  72,697,360 |
-| Hppc_LongLongScatterMap              | 3,768,696 |  7,617,272 | 36,308,728 |  72,697,336 |
-| FastUtil_Int2ObjectOpenHashMap       | 3,768,688 |  7,617,264 | 36,308,720 |  72,697,328 |
-| Eclipse_IntObjectHashMap             | 3,768,672 |  7,617,248 | 36,308,704 |  72,697,312 |
+| Map type                             |    50k    |    100k   |    500k    |     1M     |
+| ------------------------------------ |:---------:|:---------:|:----------:|:----------:|
+| Oracle_LinkedHashMap                 | 4,124,360 | 8,248,648 | 40,194,376 | 80,388,680 |
+| Oracle_HashMap                       | 3,724,352 | 7,448,640 | 36,194,368 | 72,388,672 |
+| Oracle_TreeMap                       | 3,600,048 | 7,200,048 | 36,000,048 | 72,000,048 |
+| FastUtil_Int2ObjectLinkedOpenHashMap | 2,897,296 | 5,794,448 | 24,777,360 | 49,554,576 |
+| FastUtil_Int2ObjectRBTreeMap         | 2,400,416 | 4,800,416 | 24,000,416 | 48,000,416 |
+| FastUtil_Int2ObjectAVLTreeMap        | 2,400,128 | 4,800,128 | 24,000,128 | 48,000,128 |
+| Trove_TIntObjectHashMap              | 1,726,040 | 3,451,976 | 22,816,280 | 45,632,552 |
+| Koloboke_MutableHashIntObjMap        | 1,848,832 | 3,697,408 | 16,388,864 | 32,777,472 |
+| Koloboke_UpdatableHashIntObjMap      | 1,848,832 | 3,697,408 | 16,388,864 | 32,777,472 |
+| Hppc_IntObjectHashMap                | 1,848,720 | 3,697,296 | 16,388,752 | 32,777,360 |
+| Hppc_IntObjectScatterMap             | 1,848,696 | 3,697,272 | 16,388,728 | 32,777,336 |
+| FastUtil_Int2ObjectOpenHashMap       | 1,848,688 | 3,697,264 | 16,388,720 | 32,777,328 |
+| Eclipse_IntObjectHashMap             | 1,848,672 | 3,697,248 | 16,388,704 | 32,777,312 |
+| Reference size                       | 1,200,056 | 2,400,056 | 12,000,056 | 24,000,056 |
 
 ![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.memory.int.object.png)
+
+if take memory size of Oracle_array by 100% we can make related size values in %
+
+| Set type                             |  50k   |  100k  |  500k  |   1M   |
+| ------------------------------------ |-------:| ------:|-------:|-------:|
+| Oracle_LinkedHashMap                 | 343.7% | 343.7% | 335.0% | 335.0% |
+| Oracle_HashMap                       | 310.3% | 310.4% | 301.6% | 301.6% |
+| Oracle_TreeMap                       | 300.0% | 300.0% | 300.0% | 300.0% |
+| FastUtil_Int2ObjectLinkedOpenHashMap | 241.4% | 241.4% | 206.5% | 206.5% |
+| FastUtil_Int2ObjectRBTreeMap         | 200.0% | 200.0% | 200.0% | 200.0% |
+| FastUtil_Int2ObjectAVLTreeMap        | 200.0% | 200.0% | 200.0% | 200.0% |
+| Trove_TIntObjectHashMap              | 143.8% | 143.8% | 190.1% | 190.1% |
+| Koloboke_MutableHashIntObjMap        | 154.1% | 154.1% | 136.6% | 136.6% |
+| Koloboke_UpdatableHashIntObjMap      | 154.1% | 154.1% | 136.6% | 136.6% |
+| Hppc_IntObjectHashMap                | 154.1% | 154.1% | 136.6% | 136.6% |
+| Hppc_IntObjectScatterMap             | 154.1% | 154.0% | 136.6% | 136.6% |
+| FastUtil_Int2ObjectOpenHashMap       | 154.1% | 154.0% | 136.6% | 136.6% |
+| Eclipse_IntObjectHashMap             | 154.0% | 154.0% | 136.6% | 136.6% |
+
+![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.memory.pst.int.object.png)
 
 * test count of objects allocation in maps (int,object)
 
 | Map type                             |   50k   |   100k  |   500k    |    1M     |
 | ------------------------------------ |--------:| -------:|----------:|----------:|
-| Oracle_LinkedHashMap                 | 200,002 | 400,002 | 2,000,002 | 4,000,002 |
-| Oracle_HashMap                       | 200,002 | 400,002 | 2,000,002 | 4,000,002 |
-| Oracle_TreeMap                       | 200,001 | 400,001 | 2,000,001 | 4,000,001 |
-| FastUtil_Int2ObjectRBTreeMap         | 150,003 | 300,003 | 1,500,003 | 3,000,003 |
-| FastUtil_Int2ObjectAVLTreeMap        | 150,002 | 300,002 | 1,500,002 | 3,000,002 |
-| Koloboke_MutableHashIntObjMap        | 100,009 | 200,009 | 1,000,009 | 2,000,009 |
-| Koloboke_UpdatableHashIntObjMap      | 100,009 | 200,009 | 1,000,009 | 2,000,009 |
-| Hppc_LongLongHashMap                 | 100,005 | 200,005 | 1,000,005 | 2,000,005 |
-| Trove_TIntObjectHashMap              | 100,005 | 200,005 | 1,000,005 | 2,000,005 |
-| Hppc_LongLongScatterMap              | 100,004 | 200,004 | 1,000,004 | 2,000,004 |
-| Eclipse_IntObjectHashMap             | 100,004 | 200,004 | 1,000,004 | 2,000,004 |
-| FastUtil_Int2ObjectLinkedOpenHashMap | 100,004 | 200,004 | 1,000,004 | 2,000,004 |
-| FastUtil_Int2ObjectOpenHashMap       | 100,003 | 200,003 | 1,000,003 | 2,000,003 |
+| Oracle_LinkedHashMap                 | 150,002 | 300,002 | 1,500,002 | 3,000,002 |
+| Oracle_HashMap                       | 150,002 | 300,002 | 1,500,002 | 3,000,002 |
+| Oracle_TreeMap                       | 150,001 | 300,001 | 1,500,001 | 3,000,001 |
+| FastUtil_Int2ObjectRBTreeMap         | 100,003 | 200,003 | 1,000,003 | 2,000,003 |
+| FastUtil_Int2ObjectAVLTreeMap        | 100,002 | 200,002 | 1,000,002 | 2,000,002 |
+| Koloboke_MutableHashIntObjMap        |  50,009 | 100,009 |   500,009 | 1,000,009 |
+| Koloboke_UpdatableHashIntObjMap      |  50,009 | 100,009 |   500,009 | 1,000,009 |
+| Hppc_IntObjectHashMap                |  50,005 | 100,005 |   500,005 | 1,000,005 |
+| Trove_TIntObjectHashMap              |  50,005 | 100,005 |   500,005 | 1,000,005 |
+| Hppc_IntObjectScatterMap             |  50,004 | 100,004 |   500,004 | 1,000,004 |
+| Eclipse_IntObjectHashMap             |  50,004 | 100,004 |   500,004 | 1,000,004 |
+| FastUtil_Int2ObjectLinkedOpenHashMap |  50,004 | 100,004 |   500,004 | 1,000,004 |
+| FastUtil_Int2ObjectOpenHashMap       |  50,003 | 100,003 |   500,003 | 1,000,003 |
+| Reference count                      |  50,003 | 100,003 |   500,003 | 1,000,003 |
 
 ![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.memory.count.int.object.png)
