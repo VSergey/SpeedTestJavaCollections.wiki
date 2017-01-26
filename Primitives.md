@@ -20,6 +20,6 @@
 
 ## 3. Hard test of sets
 
-* [int sets hard test](Int sets hard test)
+* [sets (int) hard test](Int sets hard test)
 
-* [long sets hard test](long sets hard test)
+* [sets (long) hard test](long sets hard test)
