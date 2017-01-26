@@ -12,9 +12,9 @@
 
 ## 2. Test of sets
 
-* [int sets](Int sets)
+* [sets (int)](Int sets)
 
-* [long sets](long sets)
+* [sets (long)](long sets)
 
 
 
