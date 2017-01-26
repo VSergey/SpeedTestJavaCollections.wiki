@@ -4,6 +4,25 @@
 
 | Map type                      |    50k   |   100k   |    500k   |    1M     |
 | ----------------------------- |---------:| --------:|----------:|----------:|
+| FastUtil_IntLinkedOpenHashMap |  5,339.5 | 13,648.7 | 182,866.1 | 497,278.7 |
+| FastUtil_Int2IntRBTreeMap     | 13,690.5 | 30,702.5 | 196,783.7 | 441,800.1 |
+| Oracle_TreeMap                | 11,325.6 | 25,328.2 | 176,097.7 | 403,237.6 |
+| FastUtil_Int2IntAVLTreeMap    | 11,457.4 | 24,539.2 | 152,891.1 | 330,416.2 |
+| Hppc_IntIntHashMap            |  3,759.8 |  8,278.3 |  45,996.8 | 117,463.0 |
+| FastUtil_IntOpenHashMap       |  3,124.2 |  6,759.6 |  36,730.4 |  88,107.2 |
+| Hppc_IntIntScatterMap         |  2,847.0 |  6,747.0 |  34,734.1 |  85,044.0 |
+| Koloboke_MutableHashIntIntMap |  2,659.9 |  5,667.9 |  31,274.8 |  81,685.1 |
+| Oracle_LinkedHashMap          |  2,745.8 |  5,399.3 |  33,948.3 |  67,184.0 |
+| Oracle_HashMap                |  2,191.7 |  4,521.0 |  30,600.1 |  64,760.2 |
+| Trove_TIntIntHashMap          |  1,905.0 |  3,765.5 |  22,961.3 |  47,349.1 |
+| Eclipse_IntIntHashMap         |  1,099.7 |  2,221.7 |   9,636.7 |  19,508.1 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.combo.int.int.png)
+
+* test put(int,int)
+
+| Map type                      |    50k   |   100k   |    500k   |    1M     |
+| ----------------------------- |---------:| --------:|----------:|----------:|
 | FastUtil_IntLinkedOpenHashMap |  3,927.0 | 11,237.8 | 132,505.9 | 383,132.0 |
 | FastUtil_Int2IntRBTreeMap     | 10,338.7 | 23,551.3 | 147,178.1 | 321,190.3 |
 | Oracle_TreeMap                |  7,462.7 | 16,544.2 | 105,095.1 | 234,862.2 |
