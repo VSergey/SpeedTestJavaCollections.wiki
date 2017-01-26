@@ -1,5 +1,24 @@
 ##Test (int,Object) maps
 
+* test combo(int,Object)
+
+| Map type                             |    50k   |   100k   |    500k   |    1M     |
+| ------------------------------------ |:--------:|:--------:|:---------:|:---------:|
+| FastUtil_Int2ObjectLinkedOpenHashMap |  6,498.3 | 16,929.4 | 197,064.5 | 533,184.0 |
+| FastUtil_Int2ObjectRBTreeMap         | 13,983.1 | 31,139.4 | 194,473.6 | 412,792.3 |
+| Oracle_TreeMap                       | 12,243.7 | 28,651.2 | 184,190.9 | 392,879.9 |
+| FastUtil_Int2ObjectAVLTreeMap        | 12,588.8 | 26,396.7 | 170,206.3 | 347,067.8 |
+| Hppc_IntObjectHashMap                |  4,653.3 |  9,960.0 |  60,744.7 | 153,336.0 |
+| Koloboke_MutableHashIntObjMap        |  4,412.3 |  8,468.4 |  53,052.1 | 132,020.8 |
+| FastUtil_Int2ObjectOpenHashMap       |  4,149.8 |  9,101.0 |  54,676.3 | 126,889.0 |
+| Hppc_IntObjectScatterMap             |  3,899.8 |  8,413.9 |  52,739.5 | 121,247.2 |
+| Oracle_LinkedHashMap                 |  3,288.5 |  6,879.6 |  40,056.8 |  78,024.8 |
+| Oracle_HashMap                       |  2,991.2 |  5,807.8 |  32,412.9 |  68,157.6 |
+| Trove_TIntObjectHashMap              |  2,809.7 |  5,804.2 |  32,400.0 |  64,131.2 |
+| Eclipse_IntObjectHashMap             |  2,398.2 |  5,535.2 |  20,879.8 |  43,435.1 |
+
+![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20map.combo.int.object.png)
+
 * test put(int,Object)
 
 | Map type                             |   50k   |   100k   |    500k   |    1M     |
