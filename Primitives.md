@@ -13,13 +13,15 @@
 ## 2. Test of sets
 
 * [sets (int)](Int sets)
-
 * [sets (long)](long sets)
 
+## 3. Test of ists
 
+* [lists (int)](Int sets)
+* [lists (long)](Long sets)
+* [lists (double)](double sets)
 
-## 3. Hard test of sets
+## 4. Hard test of sets
 
 * [sets (int) hard test](Int sets hard test)
-
 * [sets (long) hard test](long sets hard test)
