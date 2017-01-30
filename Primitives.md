@@ -17,9 +17,9 @@
 
 ## 3. Test of ists
 
-* [lists (int)](Int sets)
-* [lists (long)](Long sets)
-* [lists (double)](double sets)
+* [lists (int)](Int lists)
+* [lists (long)](Long lists)
+* [lists (double)](double lists)
 
 ## 4. Hard test of sets
 
