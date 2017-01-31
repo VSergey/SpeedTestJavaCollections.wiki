@@ -26,13 +26,13 @@
 
 | List type                    |  50k  | 100k  |  500k   |    1M    |
 | ---------------------------- |------:| -----:|--------:|---------:|
-| Oracle_LinkedList            | 240.4 | 482.2 | 6,197.2 | 14,681.2 |
-| Oracle_ArrayList             | 183.8 | 443.3 | 3,230.2 |  5,943.7 |
-| Hppc_LongArrayList           | 236.3 | 458.3 | 2,153.4 |  4,679.4 |
-| FastUtil_LongBigArrayBigList |  70.2 | 149.3 |   695.1 |  1,470.4 |
-| Trove_TLongArrayList         |  18.7 |  46.6 |   206.1 |    505.1 |
-| FastUtil_LongArrayList       |  20.9 |  36.2 |   215.9 |    502.6 |
-| Eclipse_LongArrayList        |  19.2 |  37.1 |   216.3 |    455.4 |
+| Oracle_LinkedList            | 203.4 | 379.3 | 7,073.2 | 11,339.1 |
+| Hppc_LongArrayList           | 241.3 | 471.8 | 2,453.4 |  4,719.6 |
+| Oracle_ArrayList             |  69.8 | 143.1 | 1,716.4 |  3,020.2 |
+| FastUtil_LongBigArrayBigList |  78.1 | 159.5 |   779.0 |  1,514.8 |
+| FastUtil_LongArrayList       |  22.9 |  49.4 |   193.9 |    583.8 |
+| Eclipse_LongArrayList        |  23.1 |  45.7 |   242.8 |    574.1 |
+| Trove_TLongArrayList         |  21.7 |  50.1 |   215.0 |    550.9 |
 
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.get.long.png)
 
