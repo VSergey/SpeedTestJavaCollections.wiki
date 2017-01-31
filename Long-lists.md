@@ -2,8 +2,15 @@
 
 * test combo operations with (long)
 
-| List type                      |   50k    |   100k   |   500k    |   1M   |
-| ----------------------------- |---------:| --------:|----------:|----------:|
+| List type                    |  50k  |  100k   |  500k   |    1M    |
+| ---------------------------- |------:| -------:|--------:|---------:|
+| Oracle_LinkedList            | 505.5 | 1,037.5 | 6,535.9 | 12,881.1 |
+| Oracle_ArrayList             | 488.4 |   793.9 | 4,273.4 |  9,188.9 |
+| Hppc_LongArrayList           | 477.7 |   992.6 | 4,989.0 |  9,006.1 |
+| FastUtil_LongBigArrayBigList | 333.3 |   678.9 | 3,342.7 |  6,502.5 |
+| Eclipse_LongArrayList        | 262.2 |   589.6 | 3,131.4 |  5,534.4 |
+| Trove_TLongArrayList         | 225.3 |   477.0 | 2,294.4 |  4,893.1 |
+| FastUtil_LongArrayList       | 188.7 |   383.3 | 1,690.2 |  3,722.6 |
 
 ![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.combo.long.png)
 
