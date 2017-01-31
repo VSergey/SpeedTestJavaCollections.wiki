@@ -25,16 +25,15 @@
 
 * test get(int)
 
-| List type                   |     50k     |   100k  |   500k    |  1M   |
-| --------------------------- |------------:| -----------:|--------------:|--------------:|
-| Trove_TIntLinkedList        | 1,097,324.0 | 4,330,917.5 | 164,058,871.8 | 936,535,701.2 |
-| Oracle_LinkedList           |       212.5 |       447.8 |       6,176.2 |      12,427.9 |
-| Oracle_ArrayList            |       212.2 |       436.8 |       2,359.8 |       5,245.3 |
-| Hppc_IntArrayList           |       244.5 |       523.4 |       2,126.8 |       4,434.1 |
-| FastUtil_IntBigArrayBigList |        80.4 |       181.7 |         818.0 |       1,601.8 |
-| Eclipse_IntArrayList        |        17.7 |        39.6 |         187.6 |         420.9 |
-| FastUtil_IntArrayList       |        18.5 |        37.5 |         193.7 |         403.0 |
-| Trove_TIntArrayList         |        18.0 |        34.2 |         179.7 |         351.3 |
+| List type                   | 50k   | 100k  |  500k   |    1M    |
+| --------------------------- |------:| -----:|--------:|---------:|
+| Oracle_LinkedList           | 236.9 | 491.1 | 5,285.7 | 13,743.2 |
+| Hppc_IntArrayList           | 247.4 | 496.5 | 2,456.5 |  4,461.4 |
+| Oracle_ArrayList            |  58.4 | 133.4 | 1,240.9 |  3,189.3 |
+| FastUtil_IntBigArrayBigList |  89.6 | 149.7 |   776.2 |  1,713.9 |
+| Trove_TIntArrayList         |  17.2 |  38.6 |   168.6 |    383.1 |
+| Eclipse_IntArrayList        |  18.7 |  40.6 |   173.7 |    378.3 |
+| FastUtil_IntArrayList       |  17.2 |  40.8 |   191.5 |    371.1 |
 
 ![Test get](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.get.int.png)
 
