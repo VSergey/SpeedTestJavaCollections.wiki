@@ -67,8 +67,8 @@
 | Trove_TDoubleArrayList         |   655,408 | 1,310,768 |  5,242,928 | 10,485,808 |
 | Hppc_DoubleArrayList           |   523,336 | 1,177,416 |  5,960,376 |  8,940,528 |
 | FastUtil_DoubleBigArrayBigList |   524,352 | 1,048,640 |  4,194,368 |  8,388,672 |
-| FastUtil_DoubleLinkedList      |   524,328 | 1,048,616 |  4,194,344 |  8,388,648 |
-| Eclipse_DoubleLinkedList       |   470,736 | 1,059,120 |  5,361,680 |  8,042,504 |
+| FastUtil_DoubleArrayList       |   524,328 | 1,048,616 |  4,194,344 |  8,388,648 |
+| Eclipse_DoubleArrayist         |   470,736 | 1,059,120 |  5,361,680 |  8,042,504 |
 | Oracle_array                   |   400,016 |   800,016 |  4,000,016 |  8,000,016 |
 
 ![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.memory.double.png)
@@ -83,8 +83,8 @@ if take memory size of Oracle_array by 100% we can make related size values in %
 | Trove_TDoubleArrayList         | 163.8% | 163.8% | 131.1% | 131.1% |
 | Hppc_DoubleArrayList           | 130.8% | 147.2% | 149.0% | 111.8% |
 | FastUtil_DoubleBigArrayBigList | 131.1% | 131.1% | 104.9% | 104.9% |
-| FastUtil_DoubleLinkedList      | 131.1% | 131.1% | 104.9% | 104.9% |
-| Eclipse_DoubleLinkedList       | 117.7% | 132.4% | 134.0% | 100.5% |
+| FastUtil_DoubleArrayList       | 131.1% | 131.1% | 104.9% | 104.9% |
+| Eclipse_DoubleArrayList        | 117.7% | 132.4% | 134.0% | 100.5% |
 | Oracle_array                   | 100.0% | 100.0% | 100.0% | 100.0% |
 
 ![Test memory](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.memory.pst.double.png)
@@ -98,7 +98,7 @@ if take memory size of Oracle_array by 100% we can make related size values in %
 | Trove_TDoubleLinkedList        |  50001 | 100001 |  500001 | 1000001 |
 | FastUtil_DoubleBigArrayBigList |      3 |      3 |       3 |       3 |
 | Hppc_DoubleArrayList           |      3 |      3 |       3 |       3 |
-| Eclipse_DoubleLinkedList       |      2 |      2 |       2 |       2 |
-| FastUtil_DoubleLinkedList      |      2 |      2 |       2 |       2 |
+| Eclipse_DoubleArrayList        |      2 |      2 |       2 |       2 |
+| FastUtil_DoubleArrayList       |      2 |      2 |       2 |       2 |
 | Trove_TDoubleArrayList         |      2 |      2 |       2 |       2 |
 | Oracle_array                   |      1 |      1 |       1 |       1 |
