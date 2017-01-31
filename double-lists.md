@@ -2,8 +2,16 @@
 
 * test combo operations with (double)
 
-| List type                      |   50k    |   100k   |   500k    |   1M   |
-| ----------------------------- |---------:| --------:|----------:|----------:|
+| List type                       |  50k  |  100k   |  500k   |    1M    |
+| ----------------------------==- |------:| -------:|--------:|---------:|
+| Eclipse_DoubleArrayList         | 490.9 | 1,070.4 | 5,715.0 | 10,134.9 |
+| Hppc_DoubleArrayList            | 501.9 | 1,026.0 | 5,384.3 |  9,907.4 |
+| Oracle_ArrayList                | 435.6 |   868.3 | 4,379.0 |  9,430.0 |
+| Oracle_LinkedList               | 379.7 |   755.1 | 4,106.3 |  9,190.0 |
+| FastUtil_DoubleArrayList        | 444.7 |   898.2 | 4,272.2 |  9,020.0 |
+| FastUtil_DoubleBigArrayBigList  | 450.1 |   949.8 | 4,460.4 |  8,952.8 |
+| Trove_TDoubleLinkedList         | 198.7 |   398.6 | 2,017.9 |  4,248.7 |
+| Trove_TDoubleArrayList          | 203.0 |   451.4 | 1,829.1 |  3,807.9 | 
 
 ![Test combo](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20list.combo.double.png)
 
