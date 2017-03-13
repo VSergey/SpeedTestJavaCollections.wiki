@@ -15,7 +15,7 @@
 * [sets (int)](Int sets)
 * [sets (long)](long sets)
 
-## 3. Test of ists
+## 3. Test of lists
 
 * [lists (int)](Int lists)
 * [lists (long)](Long lists)
