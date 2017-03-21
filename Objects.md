@@ -6,3 +6,6 @@
 
 * [sets](Object sets)
 
+## 3. Test of lists
+
+* [lists](Object lists)
