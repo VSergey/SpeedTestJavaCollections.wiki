@@ -16,7 +16,7 @@
 | Oracle_LinkedSet             	|  5,032.9 | 12,537.1 |  72,226.2 | 150,878.7 |
 | Oracle_HashSet               	|  5,047.4 | 12,604.1 |  75,915.3 | 143,677.6 |
 
-![Test put](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.object.png)
+![Test add](https://github.com/VSergey/SpeedTestJavaCollections/blob/master/docs/Test%20set.add.object.png)
 
 * test memory utilization in set(String)
 
