@@ -1,5 +1,3 @@
-1. Test of [maps](Object maps)
-
-2. Test of [sets](Object sets)
-
-3. Test of [lists](Object lists)
+1. [maps](Object maps)
+2. [sets](Object sets)
+3. [lists](Object lists)
