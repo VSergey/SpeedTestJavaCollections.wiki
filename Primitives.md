@@ -12,8 +12,8 @@
 
 ## 2. Test of sets
 
-* [sets (int)](Int sets)
-* [sets (long)](long sets)
+* [sets of int](Int sets)
+* [sets of long](long sets)
 
 ## 3. Test of lists
 
