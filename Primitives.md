@@ -17,11 +17,11 @@
 
 ## 3. Test of lists
 
-* [lists (int)](Int lists)
-* [lists (long)](Long lists)
-* [lists (double)](double lists)
+* [lists of int](Int lists)
+* [lists of long](Long lists)
+* [lists of double](double lists)
 
 ## 4. Hard test of sets
 
-* [sets (int) hard test](Int sets hard test)
-* [sets (long) hard test](long sets hard test)
+* [sets of int - hard test](Int sets hard test)
+* [sets of long - hard test](long sets hard test)
